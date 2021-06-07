@@ -1,1 +1,1 @@
-![](https://github.com/miosee/dsPIC-oscilloscope/blob/main/Documentation/schéma-bloc général.png)
+![](https://github.com/miosee/dsPIC-oscilloscope/blob/main/Documentation/schéma-bloc%20général.png)
