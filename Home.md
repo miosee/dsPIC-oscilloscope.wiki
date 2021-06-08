@@ -1,1 +1,1 @@
-La méthodologie utilisée dans le projet est décrite [ici](https://github.com/miosee/dsPIC-oscilloscope/wiki/Evolution-du-projet).
+La méthodologie utilisée dans le projet est décrite [ici](https://github.com/miosee/dsPIC-oscilloscope/wiki/méthodologie-utilisée).
