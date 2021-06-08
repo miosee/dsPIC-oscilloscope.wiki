@@ -5,7 +5,3 @@ Le micro-contrôleur n'a pas besoin de performances particulières. Le projet au
 
 Nous utiliserons un [dsPIC33FJ128MC802](https://github.com/miosee/dsPIC-oscilloscope/wiki/dsPIC33FJ128MC802)
 
-# Le convertisseur USB-UART
-
-# Le PC
-
