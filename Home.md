@@ -1,1 +1,1 @@
-Welcome to the dsPIC-oscilloscope wiki!
+La méthodologie utilisée dans le projet est décrite [ici](https://github.com/miosee/dsPIC-oscilloscope/wiki/Evolution-du-projet).
