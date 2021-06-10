@@ -13,3 +13,5 @@
 * Par contre, notre µC ne possède pas de périphérique USB.  Nous utiliserons un [convertisseur USB-UART](https://github.com/miosee/dsPIC-oscilloscope/wiki/Convertisseur-USB-UART), qui sera notre 3ème bloc fonctionnel.
 * Enfin, il faudra écrire une [application pour le PC hôte](https://github.com/miosee/dsPIC-oscilloscope/wiki/Application-PC).  Nous l'écrirons en Python.
 
+Sur base de cette première analyse, nous pouvons dessiner un [schéma-bloc général](https://github.com/miosee/dsPIC-oscilloscope/wiki/schéma-bloc-général) de notre système.
+
